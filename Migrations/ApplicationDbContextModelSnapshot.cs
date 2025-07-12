@@ -242,7 +242,7 @@ namespace NotaBene.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Note");
+                    b.ToTable("Notes");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
