@@ -4,10 +4,6 @@ NotaBene is a full-stack notes application inspired by
 [Simplenote](https://simplenote.com/). NotaBene is built on a C#/ASP.NET Core
 REST API backend and TypeScript/Angular SPA frontend.
 
-![NotaBene registration screen](assets/hello-there.png)
-
-![NotaBene home screen](assets/kino-loy.png)
-
 ## Tech Stack
 
 - **Frontend:** TypeScript/Angular SPA (built and served as static files)
